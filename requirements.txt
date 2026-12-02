@@ -2,5 +2,4 @@ comtypes==1.5.0
 keyboard==0.13.5
 Pillow==13.0.0
 pycaw==20260927
-pyinstaller==6.22.3
 pystray==0.19.5

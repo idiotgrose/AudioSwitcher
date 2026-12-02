@@ -21,14 +21,10 @@ The app stores user settings in
 `%APPDATA%\HeadphoneAudioSwitcher\config.json`; settings are not stored in the
 project folder.
 
-## Build
+## Download
 
-Run this from PowerShell in the project directory:
-
-```powershell
-.\build.ps1
-```
-
-The script builds `dist\AudioSwitcher.exe` with PyInstaller and increments
-`build_number.txt`. To create the Windows installer, first build the executable,
-then compile `installer\AudioSwitcher.iss` with Inno Setup 6.
+Download the latest finished installer from the
+[GitHub Releases](https://github.com/idiotgrose/AudioSwitcher/releases) page
+when a release is available. The repository contains the application source
+and runtime dependencies; maintainer build and installer files are kept out of
+the public source listing.

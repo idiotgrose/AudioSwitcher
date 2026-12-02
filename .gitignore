@@ -8,12 +8,13 @@ __pycache__/
 .vscode/
 PROJECT_MAP.md
 AudioSwitcher.spec
+build.ps1
 
 # Build outputs
 build/
 dist/
-installer/*.exe
-installer/installer/
+installer/
+headphones.png
 
 # Local settings, logs, and secrets
 config.json
