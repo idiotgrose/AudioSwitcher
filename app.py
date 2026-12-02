@@ -510,8 +510,12 @@ class AudioSwitcherApp:
         self.main_frame, textvariable=self.status_var, style="Status.TLabel"
     ).pack(anchor="w", pady=(2, 6))
 
-    with open(resource_path("build_number.txt"), "r", encoding="ascii") as f:
-      build_number = int(f.read().strip())
+    try:
+      with open(resource_path("build_number.txt"), "r", encoding="ascii") as f:
+        build_number = int(f.read().strip())
+      build_label = f"Build {build_number:04d}"
+    except FileNotFoundError:
+      build_label = "Source build"
 
     btn_frame = ttk.Frame(self.main_frame)
     btn_frame.pack(fill="x", side="bottom")
@@ -543,7 +547,7 @@ class AudioSwitcherApp:
     ).pack(side="left", padx=(6, 0))
     tk.Label(
         btn_frame,
-        text=f"miki // {date.today().year} // Build {build_number:04d}",
+        text=f"miki // {date.today().year} // {build_label}",
         bg=WINDOW_BG,
         fg="#777777",
         font=("Segoe UI", 7),
