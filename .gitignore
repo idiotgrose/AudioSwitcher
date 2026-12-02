@@ -15,6 +15,7 @@ build/
 dist/
 installer/
 headphones.png
+build_number.txt
 
 # Local settings, logs, and secrets
 config.json
