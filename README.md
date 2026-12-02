@@ -13,6 +13,8 @@ be activated from the main window, a keyboard shortcut, or the system tray.
 - See an on-screen notification after switching and review activity or errors in the built-in console.
 - Dark interface with rounded controls.
 
+![The AudioSwitcher desktop utility window, displaying two saved audio device profiles.  Visible text includes AudioSwitcher, Audio Output Switcher, Refresh, Add Device, Cycle Devices Hotkey, Start with Windows, Start minimized to tray. The layout is practical and organized, with a calm technical tone.](screenshots/main-window.png)
+
 
 ## Requirements
 
