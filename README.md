@@ -4,14 +4,15 @@ AudioSwitcher is a Windows desktop utility for switching between saved audio
 device profiles. Profiles can include playback and microphone devices and can
 be activated from the main window, a keyboard shortcut, or the system tray.
 
-Save multiple audio-device profiles and quickly switch between playback outputs.
-Optionally pair a microphone with each profile, or keep the current microphone.
-Assign hotkeys to individual profiles and a separate hotkey to cycle through devices.
-See the active profile immediately—the In Use indicator is detected at startup.
-Switch devices from the system tray, hide the window to the tray, and optionally start with Windows or minimized.
-Refresh the device list, scroll through profiles, and hover over long device names to see their full names.
-See an on-screen notification after switching and review activity or errors in the built-in console.
-Dark interface with rounded controls.
+- Save multiple audio-device profiles and quickly switch between playback outputs.
+- Optionally pair a microphone with each profile, or keep the current microphone.
+- Assign hotkeys to individual profiles and a separate hotkey to cycle through devices.
+- See the active profile immediately—the In Use indicator is detected at startup.
+- Switch devices from the system tray, hide the window to the tray, and optionally start with Windows or minimized.
+- Refresh the device list, scroll through profiles, and hover over long device names to see their full names.
+- See an on-screen notification after switching and review activity or errors in the built-in console.
+- Dark interface with rounded controls.
+
 
 ## Requirements
 
